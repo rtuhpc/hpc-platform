@@ -63,8 +63,6 @@ Use this if your institution is not in LAIFE. You need eParaksts Mobile, a Latvi
 6. MyAccessID asks you to verify your email. Open the email from MyAccessID (sender `no-reply@eduteams.org`, subject *Email address verification*), click the link, and click **Continue** on the page that opens.
 7. You are sent back to Waldur. Continue with step 3 above (accept the terms).
 
-**[TODO: the MyAccessID registration form asks users to accept the LUMI General Terms of Use and Puhuri data processing; confirm with the MyAccessID/Puhuri side that this is expected for Rudens users.]**
-
 ![Step 2: Login with eIDAS.](../images/myaccessid_eidas.png)
 
 ![Step 3: choose the country of your eID.](../images/eidas_country.png)
@@ -275,10 +273,6 @@ Current prices: <https://hpc.rtu.lv/hpc/pakalpojumi/cenas/>.
 
 ![Budget on the resource page: used / total.](../images/waldur_budget.png)
 
-**[TODO: after the Waldur unit is renamed from CPU to Core H, retake the budget screenshot from a resource with usage, in light theme.]**
-
-**[SCREENSHOT TO ADD: Usage tab of a project that has some usage (the chart is empty on a new project). Hide other projects' names.]**
-
 **Need more Core H?** Your group leader asks HPC Centre staff at <hpc.support@rtu.lv>. Admins do not add Core H to individual users; the budget belongs to the project.
 
 **How to spend less:**
@@ -341,8 +335,6 @@ The same accounts, partitions and budget apply to all of these.
 | Anything else, or you are not sure | | Write to <hpc.support@rtu.lv> with your job ID. |
 
 ![A job waiting with reason AssocGrpMemMinutes: a project limit stops it from starting.](../images/term_squeue_pending.png)
-
-**[TODO: AssocGrpMemMinutes appeared on a new project with 0 of 100,000 h used; check the Slurm limits that Waldur sets.]**
 
 **My job finished but did not work.** Open its `.out` file first; the answer is usually in the last lines. Then check:
 
