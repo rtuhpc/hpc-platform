@@ -1,0 +1,256 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudens: Getting help from AI &mdash; HPC-NET 0.2 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+    <link rel="canonical" href="/hpc-platform/rudens-docs/en/rudens-ai-prompts.html" />
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=10f1778b"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Galaxy portal" href="../../galaxy.html" />
+    <link rel="prev" title="Rudens: Moving from Moab/Torque to Slurm" href="rudens-moving-from-torque.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            HPC-NET
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../hpc_platform.html">WALDUR: Access the HPC Platform</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../01_waldur.html">Virtual desktops</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../hpc.html">HPC cluster (supercomputer)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rudens-user-guide.html">Rudens: User guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rudens-moving-from-torque.html">Rudens: Moving from Moab/Torque to Slurm</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Rudens: Getting help from AI</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#before-you-start">1. Before you start</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#prompt-0-rudens-context-paste-this-first-every-time">2. Prompt 0: Rudens context (paste this first, every time)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#prompt-1-convert-my-old-script-to-slurm">3. Prompt 1: Convert my old script to Slurm</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#more-prompts">4. More prompts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#when-to-ask-a-person-instead">5. When to ask a person instead</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../galaxy.html">Galaxy portal</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../02_jupyter_hub.html">Jupyter Hub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../seqr.html">Seqr portal</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../lti.html">Integration with MOODLE</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../examples.html">HPC examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../learning_resources.html">Additional Guides and Learning Resources</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">HPC-NET</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Rudens: Getting help from AI</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/rudens-docs/en/rudens-ai-prompts.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="rudens-getting-help-from-ai">
+<h1>Rudens: Getting help from AI<a class="headerlink" href="#rudens-getting-help-from-ai" title="Link to this heading"></a></h1>
+<p>AI assistants (ChatGPT, Claude, Gemini, Copilot and others) can convert old scripts, write new ones and explain errors. They give much better answers when they know how Rudens works, so this guide gives you ready prompts (texts to paste) that tell them.</p>
+<section id="before-you-start">
+<h2>1. Before you start<a class="headerlink" href="#before-you-start" title="Link to this heading"></a></h2>
+<p><strong>Never paste into an AI:</strong></p>
+<ul class="simple">
+<li><p>passwords, SSH private keys (the file without <code class="docutils literal notranslate"><span class="pre">.pub</span></code>), tokens or other secrets;</p></li>
+<li><p>personal data, patient data, or data your contract says is confidential;</p></li>
+<li><p>other people’s files without their permission.</p></li>
+</ul>
+<p>Usernames, job IDs, job scripts and error messages are fine.</p>
+<p><strong>AI can be wrong.</strong> Always read what it gives you, test it with a short run first, and never run a command it suggests with <code class="docutils literal notranslate"><span class="pre">sudo</span></code>, or one that deletes files, unless you understand it.</p>
+<p><strong>How to use the prompts, in 4 steps:</strong></p>
+<ol class="arabic simple">
+<li><p>Start a new chat with the AI.</p></li>
+<li><p>Copy <strong>Prompt 0</strong> (the Rudens context) and paste it.</p></li>
+<li><p>Below it, paste the prompt for your task and fill in your part (your script, error or description).</p></li>
+<li><p>Send. Check the answer, test it with a short run, and ask follow-up questions in the same chat.</p></li>
+</ol>
+<p><img alt="Prompt 0 pasted into a new chat, with the task prompt below it." src="../../_images/ai_chat_prompts.png" /></p>
+</section>
+<section id="prompt-0-rudens-context-paste-this-first-every-time">
+<h2>2. Prompt 0: Rudens context (paste this first, every time)<a class="headerlink" href="#prompt-0-rudens-context-paste-this-first-every-time" title="Link to this heading"></a></h2>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">You</span> <span class="n">are</span> <span class="n">helping</span> <span class="n">a</span> <span class="n">researcher</span> <span class="n">use</span> <span class="n">the</span> <span class="n">Rudens</span> <span class="n">HPC</span> <span class="n">cluster</span> <span class="n">at</span> <span class="n">Riga</span> <span class="n">Technical</span> <span class="n">University</span><span class="o">.</span> <span class="n">Explain</span> <span class="n">simply</span><span class="p">,</span> <span class="n">step</span> <span class="n">by</span> <span class="n">step</span><span class="p">,</span> <span class="ow">and</span> <span class="n">avoid</span> <span class="n">jargon</span><span class="o">.</span>
+
+<span class="n">Facts</span> <span class="n">about</span> <span class="n">Rudens</span> <span class="p">(</span><span class="n">use</span> <span class="n">only</span> <span class="n">these</span><span class="p">;</span> <span class="n">do</span> <span class="ow">not</span> <span class="n">invent</span> <span class="n">anything</span> <span class="k">else</span><span class="p">):</span>
+<span class="o">-</span> <span class="n">Scheduler</span><span class="p">:</span> <span class="n">Slurm</span><span class="o">.</span> <span class="n">Moab</span><span class="p">,</span> <span class="n">Torque</span><span class="p">,</span> <span class="n">PBS</span> <span class="ow">and</span> <span class="n">MAM</span> <span class="n">are</span> <span class="n">NOT</span> <span class="n">available</span><span class="p">;</span> <span class="n">never</span> <span class="n">suggest</span> <span class="n">qsub</span><span class="p">,</span> <span class="n">qstat</span><span class="p">,</span> <span class="n">msub</span><span class="p">,</span> <span class="n">showq</span><span class="p">,</span> <span class="n">checkjob</span> <span class="ow">or</span> <span class="c1">#PBS lines.</span>
+<span class="o">-</span> <span class="n">Operating</span> <span class="n">system</span><span class="p">:</span> <span class="n">AlmaLinux</span> <span class="mf">9.</span> <span class="n">Software</span> <span class="ow">is</span> <span class="n">loaded</span> <span class="k">with</span> <span class="s2">"module load &lt;name&gt;"</span><span class="p">;</span> <span class="n">the</span> <span class="n">user</span> <span class="n">can</span> <span class="nb">list</span> <span class="n">it</span> <span class="k">with</span> <span class="s2">"module avail"</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">Partitions</span><span class="p">:</span> <span class="n">cpu</span> <span class="ow">and</span> <span class="n">gpu</span><span class="p">,</span> <span class="n">both</span> <span class="k">with</span> <span class="n">a</span> <span class="mi">24</span><span class="o">-</span><span class="n">hour</span> <span class="n">limit</span><span class="o">.</span> <span class="n">There</span> <span class="ow">is</span> <span class="n">no</span> <span class="n">debug</span> <span class="n">partition</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">Every</span> <span class="n">job</span> <span class="n">must</span> <span class="nb">set</span> <span class="o">--</span><span class="n">account</span><span class="p">,</span> <span class="o">--</span><span class="n">partition</span> <span class="ow">and</span> <span class="o">--</span><span class="n">time</span><span class="o">.</span> <span class="n">The</span> <span class="n">account</span> <span class="ow">is</span> <span class="n">shown</span> <span class="n">on</span> <span class="n">the</span> <span class="n">user</span><span class="s1">'s Rudens resource page in Waldur (or checked with: sacctmgr show assoc user=$USER format=account%30).</span>
+<span class="o">-</span> <span class="n">Budget</span> <span class="ow">is</span> <span class="n">counted</span> <span class="ow">in</span> <span class="n">Core</span> <span class="n">H</span><span class="p">:</span> <span class="mi">1</span> <span class="n">CPU</span> <span class="n">core</span> <span class="k">for</span> <span class="mi">1</span> <span class="n">hour</span> <span class="o">=</span> <span class="mi">1</span> <span class="n">Core</span> <span class="n">H</span><span class="p">;</span> <span class="mi">1</span> <span class="n">GPU</span> <span class="k">for</span> <span class="mi">1</span> <span class="n">hour</span> <span class="o">=</span> <span class="mi">12</span> <span class="n">Core</span> <span class="n">H</span><span class="o">.</span> <span class="n">Jobs</span> <span class="n">are</span> <span class="n">charged</span> <span class="k">for</span> <span class="n">reserved</span> <span class="n">resources</span> <span class="n">x</span> <span class="n">actual</span> <span class="n">run</span> <span class="n">time</span><span class="o">.</span>
+<span class="o">-</span> <span class="o">--</span><span class="n">mem</span> <span class="ow">is</span> <span class="n">per</span> <span class="n">node</span> <span class="p">(</span><span class="n">per</span> <span class="n">computer</span><span class="p">),</span> <span class="ow">not</span> <span class="n">per</span> <span class="n">job</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">MPI</span> <span class="n">programs</span> <span class="n">are</span> <span class="n">started</span> <span class="k">with</span> <span class="s2">"srun ./program"</span><span class="p">,</span> <span class="ow">not</span> <span class="n">mpirun</span> <span class="k">with</span> <span class="n">a</span> <span class="n">machinefile</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">Email</span> <span class="n">notifications</span> <span class="p">(</span><span class="o">--</span><span class="n">mail</span><span class="o">-</span><span class="nb">type</span><span class="p">)</span> <span class="n">are</span> <span class="ow">not</span> <span class="nb">set</span> <span class="n">up</span><span class="p">;</span> <span class="n">do</span> <span class="ow">not</span> <span class="n">use</span> <span class="n">them</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">Jobs</span> <span class="n">start</span> <span class="ow">in</span> <span class="n">the</span> <span class="n">directory</span> <span class="n">where</span> <span class="n">sbatch</span> <span class="n">was</span> <span class="n">run</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">squeue</span> <span class="n">shows</span> <span class="n">ST</span> <span class="o">=</span> <span class="n">PD</span> <span class="p">(</span><span class="n">waiting</span><span class="p">)</span> <span class="ow">or</span> <span class="n">R</span> <span class="p">(</span><span class="n">running</span><span class="p">);</span> <span class="n">finished</span> <span class="n">jobs</span> <span class="n">disappear</span> <span class="kn">from</span><span class="w"> </span><span class="nn">squeue</span> <span class="ow">and</span> <span class="n">are</span> <span class="n">seen</span> <span class="k">with</span> <span class="n">sacct</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">Heavy</span> <span class="n">computations</span> <span class="n">must</span> <span class="ow">not</span> <span class="n">run</span> <span class="n">on</span> <span class="n">the</span> <span class="n">login</span> <span class="n">node</span><span class="p">;</span> <span class="n">they</span> <span class="n">must</span> <span class="n">be</span> <span class="n">Slurm</span> <span class="n">jobs</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">Users</span> <span class="n">have</span> <span class="n">no</span> <span class="n">admin</span> <span class="n">rights</span><span class="p">:</span> <span class="n">never</span> <span class="n">suggest</span> <span class="n">sudo</span><span class="p">,</span> <span class="n">installing</span> <span class="n">system</span> <span class="n">packages</span><span class="p">,</span> <span class="ow">or</span> <span class="n">editing</span> <span class="n">Slurm</span> <span class="n">settings</span><span class="o">.</span>
+
+<span class="n">How</span> <span class="n">to</span> <span class="n">answer</span><span class="p">:</span>
+<span class="o">-</span> <span class="n">If</span> <span class="n">you</span> <span class="n">need</span> <span class="n">information</span> <span class="n">you</span> <span class="n">don</span><span class="s1">'t have (a module name, the account name, an error message), ask me for it or tell me which command to run to find it. Do not guess names of modules, partitions or accounts.</span>
+<span class="o">-</span> <span class="n">When</span> <span class="n">you</span> <span class="n">give</span> <span class="n">a</span> <span class="n">job</span> <span class="n">script</span><span class="p">,</span> <span class="n">give</span> <span class="n">the</span> <span class="n">complete</span> <span class="n">script</span><span class="p">,</span> <span class="n">ready</span> <span class="n">to</span> <span class="n">save</span><span class="p">,</span> <span class="k">with</span> <span class="n">a</span> <span class="n">short</span> <span class="n">comment</span> <span class="n">on</span> <span class="n">each</span> <span class="c1">#SBATCH line.</span>
+<span class="o">-</span> <span class="n">If</span> <span class="n">the</span> <span class="n">problem</span> <span class="n">looks</span> <span class="n">like</span> <span class="n">something</span> <span class="n">only</span> <span class="n">administrators</span> <span class="n">can</span> <span class="n">fix</span> <span class="p">(</span><span class="n">budget</span><span class="p">,</span> <span class="n">access</span><span class="p">,</span> <span class="n">broken</span> <span class="n">nodes</span><span class="p">,</span> <span class="n">missing</span> <span class="n">software</span><span class="p">),</span> <span class="n">say</span> <span class="n">so</span> <span class="ow">and</span> <span class="n">tell</span> <span class="n">me</span> <span class="n">to</span> <span class="n">contact</span> <span class="n">hpc</span><span class="o">.</span><span class="n">support</span><span class="nd">@rtu</span><span class="o">.</span><span class="n">lv</span> <span class="k">with</span> <span class="n">the</span> <span class="n">job</span> <span class="n">ID</span><span class="o">.</span>
+<span class="o">-</span> <span class="n">Answer</span> <span class="ow">in</span> <span class="n">the</span> <span class="n">language</span> <span class="n">I</span> <span class="n">write</span> <span class="ow">in</span><span class="o">.</span>
+</pre></div>
+</div>
+</section>
+<section id="prompt-1-convert-my-old-script-to-slurm">
+<h2>3. Prompt 1: Convert my old script to Slurm<a class="headerlink" href="#prompt-1-convert-my-old-script-to-slurm" title="Link to this heading"></a></h2>
+<p>Paste Prompt 0, then this, then your old script where it says so.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Convert my old Torque/Moab job script (below) into a Slurm job script for Rudens.
+
+My Slurm account (from Waldur): &lt;write your account here, or "I don't know"&gt;
+
+Rules for the conversion:
+- Replace every #PBS line with the matching #SBATCH line:
+  -N -&gt; --job-name; -A -&gt; --account (use MY account above, not the old one); -q -&gt; --partition (choose from the Rudens partitions);
+  -l walltime -&gt; --time; -l nodes=X:ppn=Y -&gt; --nodes=X --ntasks-per-node=Y (or --ntasks=1 --cpus-per-task=Y for a single multi-threaded program);
+  -l procs -&gt; --ntasks; -l mem -&gt; --mem divided by the number of nodes; -l pmem -&gt; --mem-per-cpu; gpus=N -&gt; --gres=gpu:N;
+  -t -&gt; --array; -W depend=afterok:ID -&gt; --dependency=afterok:ID; -o/-e -&gt; --output/--error.
+  Remove -j oe, -V, -m and -M (not needed or not available).
+- Replace PBS variables: PBS_JOBID -&gt; SLURM_JOB_ID, PBS_ARRAYID -&gt; SLURM_ARRAY_TASK_ID, PBS_NP -&gt; SLURM_NTASKS, PBS_NUM_NODES -&gt; SLURM_JOB_NUM_NODES, PBS_JOBNAME -&gt; SLURM_JOB_NAME.
+- Remove "cd $PBS_O_WORKDIR" (Slurm already starts in the submit directory).
+- Replace "mpirun ... -machinefile $PBS_NODEFILE ..." with "srun ...". If OMP_NUM_THREADS is set, set it to $SLURM_CPUS_PER_TASK.
+- Add "#SBATCH --output=%x-%j.out" so the output file is named &lt;job name&gt;-&lt;job ID&gt;.out.
+- Add "module purge" before the first module load. Keep module names as they are but mark each one with "# CHECK: run module avail".
+- Keep everything else (my program, its arguments, my file paths) exactly as it is.
+- If something in my script has no clear Slurm equivalent, do not guess: keep it as a comment marked "# TODO" and explain it.
+
+Give me:
+1. The complete new script, ready to save as job.sh.
+2. A short list of what you changed and why, in plain words.
+3. A list of things I must check or fill in myself.
+4. The estimated maximum cost in Core H (reserved cores and GPUs x time limit).
+5. The commands to submit it and check that it runs.
+
+My old script:
+&lt;paste your whole old script here&gt;
+</pre></div>
+</div>
+<p>Then save the result as <code class="docutils literal notranslate"><span class="pre">job.sh</span></code>, fix anything on its “check” list, and run it once with a short <code class="docutils literal notranslate"><span class="pre">--time</span></code> and small input before the real run.</p>
+</section>
+<section id="more-prompts">
+<h2>4. More prompts<a class="headerlink" href="#more-prompts" title="Link to this heading"></a></h2>
+<p>Always paste Prompt 0 first.</p>
+<p><strong>Prompt 2: Write a new job script</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Write a Slurm job script for Rudens.
+What I want to run: &lt;describe your program, e.g. "a Python script analysis.py that uses numpy"&gt;
+How I run it on my own computer: &lt;the command, e.g. python analysis.py data.csv&gt;
+Does it use several cores / MPI / a GPU? &lt;yes / no / don't know&gt;
+How long does it take on my computer, and how much memory does it need? &lt;estimate or "don't know"&gt;
+My account: &lt;account&gt;
+Ask me questions first if you need more information. Then give the complete script and its estimated maximum cost in Core H.
+</pre></div>
+</div>
+<p><strong>Prompt 3: My job failed</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">My</span> <span class="n">Slurm</span> <span class="n">job</span> <span class="n">on</span> <span class="n">Rudens</span> <span class="n">did</span> <span class="ow">not</span> <span class="n">work</span><span class="o">.</span> <span class="n">Explain</span> <span class="n">what</span> <span class="n">went</span> <span class="n">wrong</span> <span class="ow">in</span> <span class="n">plain</span> <span class="n">words</span> <span class="ow">and</span> <span class="n">tell</span> <span class="n">me</span> <span class="n">exactly</span> <span class="n">what</span> <span class="n">to</span> <span class="n">change</span><span class="o">.</span>
+<span class="n">My</span> <span class="n">job</span> <span class="n">script</span><span class="p">:</span>
+<span class="o">&lt;</span><span class="n">paste</span> <span class="n">job</span><span class="o">.</span><span class="n">sh</span><span class="o">&gt;</span>
+<span class="n">The</span> <span class="n">last</span> <span class="mi">50</span> <span class="n">lines</span> <span class="n">of</span> <span class="n">the</span> <span class="n">output</span> <span class="n">file</span> <span class="p">(</span><span class="n">run</span><span class="p">:</span> <span class="n">tail</span> <span class="o">-</span><span class="n">n</span> <span class="mi">50</span> <span class="o">&lt;</span><span class="n">file</span><span class="o">&gt;.</span><span class="n">out</span><span class="p">):</span>
+<span class="o">&lt;</span><span class="n">paste</span><span class="o">&gt;</span>
+<span class="n">The</span> <span class="n">output</span> <span class="n">of</span><span class="p">:</span> <span class="n">sacct</span> <span class="o">-</span><span class="n">j</span> <span class="o">&lt;</span><span class="n">jobID</span><span class="o">&gt;</span> <span class="o">--</span><span class="nb">format</span><span class="o">=</span><span class="n">jobid</span><span class="p">,</span><span class="n">state</span><span class="p">,</span><span class="n">exitcode</span><span class="p">,</span><span class="n">maxrss</span><span class="p">,</span><span class="n">elapsed</span><span class="p">,</span><span class="n">reqmem</span>
+<span class="o">&lt;</span><span class="n">paste</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p><strong>Prompt 4: My job is waiting too long</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">My</span> <span class="n">Slurm</span> <span class="n">job</span> <span class="n">on</span> <span class="n">Rudens</span> <span class="n">has</span> <span class="n">been</span> <span class="n">waiting</span> <span class="k">for</span> <span class="n">a</span> <span class="n">long</span> <span class="n">time</span><span class="o">.</span> <span class="n">Tell</span> <span class="n">me</span> <span class="n">whether</span> <span class="n">this</span> <span class="ow">is</span> <span class="n">normal</span><span class="p">,</span> <span class="n">something</span> <span class="n">I</span> <span class="n">should</span> <span class="n">fix</span> <span class="ow">in</span> <span class="n">my</span> <span class="n">script</span><span class="p">,</span> <span class="ow">or</span> <span class="n">something</span> <span class="n">I</span> <span class="n">should</span> <span class="n">report</span> <span class="n">to</span> <span class="n">the</span> <span class="n">administrators</span><span class="o">.</span>
+<span class="n">The</span> <span class="n">output</span> <span class="n">of</span><span class="p">:</span> <span class="n">squeue</span> <span class="o">--</span><span class="n">me</span>
+<span class="o">&lt;</span><span class="n">paste</span><span class="o">&gt;</span>
+<span class="n">The</span> <span class="n">output</span> <span class="n">of</span><span class="p">:</span> <span class="n">scontrol</span> <span class="n">show</span> <span class="n">job</span> <span class="o">&lt;</span><span class="n">jobID</span><span class="o">&gt;</span>
+<span class="o">&lt;</span><span class="n">paste</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p><strong>Prompt 5: How much will this cost?</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Estimate</span> <span class="n">how</span> <span class="n">many</span> <span class="n">Core</span> <span class="n">H</span> <span class="n">this</span> <span class="n">job</span> <span class="n">will</span> <span class="n">use</span> <span class="n">at</span> <span class="n">most</span> <span class="p">(</span><span class="n">reserved</span> <span class="n">resources</span> <span class="n">x</span> <span class="n">time</span> <span class="n">limit</span><span class="p">)</span> <span class="ow">and</span> <span class="n">suggest</span> <span class="n">how</span> <span class="n">to</span> <span class="n">make</span> <span class="n">it</span> <span class="n">cheaper</span> <span class="n">without</span> <span class="n">making</span> <span class="n">it</span> <span class="n">slower</span><span class="o">.</span>
+<span class="o">&lt;</span><span class="n">paste</span> <span class="n">job</span><span class="o">.</span><span class="n">sh</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+</section>
+<section id="when-to-ask-a-person-instead">
+<h2>5. When to ask a person instead<a class="headerlink" href="#when-to-ask-a-person-instead" title="Link to this heading"></a></h2>
+<p>Write to <a class="reference external" href="mailto:hpc&#46;support&#37;&#52;&#48;rtu&#46;lv">hpc<span>&#46;</span>support<span>&#64;</span>rtu<span>&#46;</span>lv</a> (with your username and job ID) when:</p>
+<ul class="simple">
+<li><p>you can’t sign in, or your account, project or username is missing;</p></li>
+<li><p>your project needs more Core H;</p></li>
+<li><p>the AI says the problem needs an administrator;</p></li>
+<li><p>software you need is not in <code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">avail</span></code>;</p></li>
+<li><p>the AI’s suggestions did not help after two or three tries; include what you tried.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="rudens-moving-from-torque.html" class="btn btn-neutral float-left" title="Rudens: Moving from Moab/Torque to Slurm" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../../galaxy.html" class="btn btn-neutral float-right" title="Galaxy portal" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2025, RTU HPC center.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,651 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudens: User guide &mdash; HPC-NET 0.2 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+
+  
+    <link rel="canonical" href="/hpc-platform/rudens-docs/en/rudens-user-guide.html" />
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=10f1778b"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Rudens: Moving from Moab/Torque to Slurm" href="rudens-moving-from-torque.html" />
+    <link rel="prev" title="HPC cluster (supercomputer)" href="../../hpc.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            HPC-NET
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../hpc_platform.html">WALDUR: Access the HPC Platform</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../01_waldur.html">Virtual desktops</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../hpc.html">HPC cluster (supercomputer)</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Rudens: User guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#words-you-need">1. Words you need</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#get-access">2. Get access</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#sign-in-with-eparaksts-or-eid-myaccessid">2.1 Sign in with eParaksts or eID (MyAccessID)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#connect">3. Connect</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#open-ondemand-in-the-browser">3.1 Open OnDemand (in the browser)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ssh-terminal">3.2 SSH (terminal)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#copy-files">4. Copy files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#your-first-job">5. Your first job</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#cost-and-budget">6. Cost and budget</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#other-ways-to-run">7. Other ways to run</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#everyday-commands">8. Everyday commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#when-something-goes-wrong">9. When something goes wrong</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#example-scripts">10. Example scripts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#getting-help">11. Getting help</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="rudens-moving-from-torque.html">Rudens: Moving from Moab/Torque to Slurm</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rudens-ai-prompts.html">Rudens: Getting help from AI</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../galaxy.html">Galaxy portal</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../02_jupyter_hub.html">Jupyter Hub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../seqr.html">Seqr portal</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../lti.html">Integration with MOODLE</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../examples.html">HPC examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../learning_resources.html">Additional Guides and Learning Resources</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">HPC-NET</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Rudens: User guide</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/rudens-docs/en/rudens-user-guide.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="rudens-user-guide">
+<h1>Rudens: User guide<a class="headerlink" href="#rudens-user-guide" title="Link to this heading"></a></h1>
+<p>This guide takes you from no account to your first finished job on the Rudens (RUDENSv2) cluster at Riga Technical University, and explains what jobs cost. Read sections 1–5 in order the first time; later, sections 8 and 9 are the ones you will come back to.</p>
+<p>Two other guides belong with this one:</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="rudens-moving-from-torque.html"><span class="std std-doc">Rudens: Moving from Moab/Torque to Slurm</span></a>, for users of the old cluster.</p></li>
+<li><p><a class="reference internal" href="rudens-ai-prompts.html"><span class="std std-doc">Rudens: Getting help from AI</span></a>, ready prompts for ChatGPT, Claude and other assistants.</p></li>
+</ul>
+<section id="words-you-need">
+<h2>1. Words you need<a class="headerlink" href="#words-you-need" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Word</p></th>
+<th class="head"><p>What it means</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Project</p></td>
+<td><p>Your research group in Waldur. It has members and a budget.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Resource</p></td>
+<td><p>Your project’s place on Rudens. Its page in Waldur shows your username, your account and the budget.</p></td>
+</tr>
+<tr class="row-even"><td><p>Account</p></td>
+<td><p>Which project pays for a job. You write it in every job script as <code class="docutils literal notranslate"><span class="pre">--account=&lt;account&gt;</span></code>. It is shown on the resource page.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Username</p></td>
+<td><p>Your login name on the cluster.</p></td>
+</tr>
+<tr class="row-even"><td><p>Job</p></td>
+<td><p>One run of your program on the cluster. Every job gets a number, the job ID.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Partition</p></td>
+<td><p>Which kind of computers the job runs on: <code class="docutils literal notranslate"><span class="pre">cpu</span></code> or <code class="docutils literal notranslate"><span class="pre">gpu</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p>Time limit</p></td>
+<td><p>The longest your job may run. When it is reached, the job is stopped.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Core H</p></td>
+<td><p>The unit your budget is counted in: 1 CPU core for 1 hour. See section 6.</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="get-access">
+<h2>2. Get access<a class="headerlink" href="#get-access" title="Link to this heading"></a></h2>
+<p>Access to Rudens is managed in <strong>Waldur</strong> at <a class="reference external" href="https://nohap.hpc-net.lv/">https://nohap.hpc-net.lv/</a>.</p>
+<ol class="arabic simple">
+<li><p><strong>Get an invitation.</strong> Your group leader invites you to the project in Waldur. You get an email saying you have been invited to join the project; open the link in it. The invitation expires after the date in the email; if it has expired, ask for a new one.</p></li>
+<li><p><strong>Sign in.</strong> Choose how to sign in:</p>
+<ul class="simple">
+<li><p><strong>Latvian Academic Identity Federation (LAIFE)</strong> if your institution is a LAIFE member, such as RTU. Sign in with your institution account.</p></li>
+<li><p><strong>MyAccessID (GÉANT)</strong> if your institution is not in LAIFE: you sign in with eParaksts or an eID card instead (section 2.1).</p></li>
+</ul>
+</li>
+<li><p><strong>Accept the terms.</strong> The first time, Waldur asks you to tick <em>I agree to the Terms of Service and Privacy Policy</em>.</p></li>
+<li><p><strong>Open your resource.</strong> Open the project. Under <strong>Active limit-based resources</strong>, click your resource (offering <strong>RTU RUDENSv2</strong>).</p></li>
+</ol>
+<p><img alt="The invitation email from Waldur." src="../../_images/waldur_invite_email.png" /></p>
+<p><img alt="The Waldur sign-in page: LAIFE, or MyAccessID for eParaksts/eID." src="../../_images/waldur_login.png" /></p>
+<p><img alt="The first time, tick the box to accept the terms." src="../../_images/waldur_terms.png" /></p>
+<p><img alt="The project page in Waldur. Your Rudens resource is listed under Active limit-based resources." src="../../_images/waldur_project.png" /></p>
+<p>The resource page shows everything you need later: your <strong>username</strong>, your <strong>account</strong> for job scripts, the buttons to open Open OnDemand, the ready-made SSH command and how much of the budget is used.</p>
+<p><img alt="The resource page: username, account, Access resource button and budget." src="../../_images/waldur_resource.png" /></p>
+<p><strong>Group leaders</strong> add and remove members in the project under <strong>Team → Add</strong>: <strong>Invite by mail</strong> sends the invitation email above.</p>
+<p><img alt="Team tab of a project: Add → Invite by mail or Member." src="../../_images/waldur_team.png" /></p>
+<p><strong>Starting a new project.</strong> For now, HPC Centre staff set up new projects. The project leader writes to <a class="reference external" href="mailto:hpc&#46;support&#37;&#52;&#48;rtu&#46;lv">hpc<span>&#46;</span>support<span>&#64;</span>rtu<span>&#46;</span>lv</a> with the project name and roughly how many Core H the project needs.</p>
+<p><strong>Used the old cluster?</strong> You get a new account on Rudens. On request, HPC Centre staff copy your files from the old cluster into your new home folder. Check that everything is there and tell us if something is missing. To convert your old job scripts, see <a class="reference internal" href="rudens-moving-from-torque.html"><span class="std std-doc">Rudens: Moving from Moab/Torque to Slurm</span></a>.</p>
+<section id="sign-in-with-eparaksts-or-eid-myaccessid">
+<h3>2.1 Sign in with eParaksts or eID (MyAccessID)<a class="headerlink" href="#sign-in-with-eparaksts-or-eid-myaccessid" title="Link to this heading"></a></h3>
+<p>Use this if your institution is not in LAIFE. You need eParaksts Mobile, a Latvian eID card or another EU electronic identity. You register once; after that, steps 1–4 of this list are enough.</p>
+<ol class="arabic simple">
+<li><p>On the Waldur sign-in page, choose <strong>MyAccessID (GÉANT)</strong>.</p></li>
+<li><p>On the MyAccessID page, choose <strong>Login with eIDAS</strong>.</p></li>
+<li><p>Under <strong>Choose your eID country</strong>, choose <strong>Latvia</strong> (or the country of your eID). The page says the Swedish Research Council (Vetenskapsrådet) asks for authentication; this is expected.</p></li>
+<li><p>On the Latvian sign-in page (<em>Vienotais pieteikšanās modulis</em>), tick the consent box and sign in with <strong>eParaksts Mobile</strong>, <strong>eID</strong> or <strong>eID Scan</strong>.</p></li>
+<li><p>The <strong>Register MyAccessID Identity</strong> form opens with your name filled in. In <strong>E-mail</strong>, enter <strong>the same address the invitation was sent to</strong>. Tick all the boxes and click <strong>Submit</strong>.</p></li>
+<li><p>MyAccessID asks you to verify your email. Open the email from MyAccessID (sender <code class="docutils literal notranslate"><span class="pre">no-reply&#64;eduteams.org</span></code>, subject <em>Email address verification</em>), click the link, and click <strong>Continue</strong> on the page that opens.</p></li>
+<li><p>You are sent back to Waldur. Continue with step 3 above (accept the terms).</p></li>
+</ol>
+<p><img alt="Step 2: Login with eIDAS." src="../../_images/myaccessid_eidas.png" /></p>
+<p><img alt="Step 3: choose the country of your eID." src="../../_images/eidas_country.png" /></p>
+<p><img alt="Step 4: sign in with eParaksts Mobile, eID or eID Scan." src="../../_images/vpm_login.png" /></p>
+<p><img alt="Step 5: enter the email the invitation was sent to, tick all boxes, Submit." src="../../_images/myaccessid_register.png" /></p>
+<p><img alt="Step 6: check your mailbox, click the link, then Continue." src="../../_images/myaccessid_verify_needed.png" /></p>
+<p><img alt="After you click the link in the email: Email verification → Continue." src="../../_images/myaccessid_verified.png" /></p>
+<p>If the email does not arrive, check the spam folder; the yellow box has a button to send it again.</p>
+</section>
+</section>
+<section id="connect">
+<h2>3. Connect<a class="headerlink" href="#connect" title="Link to this heading"></a></h2>
+<p>There are two ways to work. Both reach the same cluster, the same files and the same budget, and you can switch between them at any time.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>In the browser (Open OnDemand)</p></th>
+<th class="head"><p>In a terminal (SSH)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>How to open</p></td>
+<td><p>Resource page in Waldur → <strong>Access resource → HTTPS OOD portal</strong></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">ssh</span> <span class="pre">&lt;username&gt;&#64;login01.hpc-net.lv</span></code>; the exact command is on the resource page</p></td>
+</tr>
+<tr class="row-odd"><td><p>Needs setup</p></td>
+<td><p>No</p></td>
+<td><p>Yes: an SSH key (section 3.2)</p></td>
+</tr>
+<tr class="row-even"><td><p>Good for</p></td>
+<td><p>Managing files, quick jobs, a terminal without installing anything, a graphical desktop</p></td>
+<td><p>Scripts, copying large data, users who already know the command line</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>One rule for both:</strong> the login node, where you land when you log in, is shared by everyone. Use it to edit files and submit jobs. Do not run long or heavy calculations there; run them as jobs (section 5). Heavy programs started on the login node may be stopped.</p>
+<section id="open-ondemand-in-the-browser">
+<h3>3.1 Open OnDemand (in the browser)<a class="headerlink" href="#open-ondemand-in-the-browser" title="Link to this heading"></a></h3>
+<p>On your resource page in Waldur, click <strong>Access resource → HTTPS OOD portal</strong>. Open OnDemand opens in a new tab.</p>
+<p><img alt="Opening Open OnDemand from the resource page." src="../../_images/waldur_ood_link.png" /></p>
+<p><img alt="The Open OnDemand menus." src="../../_images/ood_menus.png" /></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Menu</p></th>
+<th class="head"><p>What you can do</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Files → Home Directory</strong></p></td>
+<td><p>See, upload, download, edit and delete your files. Best for small files.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Jobs → Active Jobs</strong></p></td>
+<td><p>See your running and waiting jobs, and cancel them.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Jobs → Job Composer</strong></p></td>
+<td><p>Create a job, edit its script and submit it.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Clusters → SLURM Shell Access</strong></p></td>
+<td><p>A terminal in the browser, the same as connecting with SSH.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Interactive Apps → Desktop</strong></p></td>
+<td><p>A graphical desktop on a compute node. It uses your budget while it is open.</p></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Clusters → SLURM Shell Access opens a terminal on the login node." src="../../_images/term_shell.png" /></p>
+</section>
+<section id="ssh-terminal">
+<h3>3.2 SSH (terminal)<a class="headerlink" href="#ssh-terminal" title="Link to this heading"></a></h3>
+<p>An SSH key is like a personal key to the cluster. It has two parts: a <strong>private</strong> part that never leaves your computer, and a <strong>public</strong> part that you give to Waldur. You set it up once per computer.</p>
+<p><strong>Step 1: create the key.</strong> Open a terminal (on Windows: <em>PowerShell</em>) and run:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ssh</span><span class="o">-</span><span class="n">keygen</span> <span class="o">-</span><span class="n">t</span> <span class="n">ed25519</span>
+</pre></div>
+</div>
+<p>Press Enter to accept the suggested location, then type a passphrase (a password for the key) twice. If you already have a key from the old cluster, you can skip this step and reuse it.</p>
+<p><img alt="ssh-keygen: press Enter for the location, then type a passphrase twice." src="../../_images/term_ssh_keygen.png" /></p>
+<p><strong>Step 2: give the public part to Waldur.</strong> Show it with:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">cat</span> <span class="o">~/.</span><span class="n">ssh</span><span class="o">/</span><span class="n">id_ed25519</span><span class="o">.</span><span class="n">pub</span>
+</pre></div>
+</div>
+<p><img alt="The public key: one line starting with ssh-ed25519." src="../../_images/term_ssh_pubkey.png" /></p>
+<p>Copy the whole line (it starts with <code class="docutils literal notranslate"><span class="pre">ssh-ed25519</span></code>). In Waldur, open your user menu → <strong>Credentials → SSH keys → Add key</strong>, paste the line, give the key a name like <code class="docutils literal notranslate"><span class="pre">my-laptop</span></code>, and click <strong>Import key</strong>. It takes about 10 minutes to reach the cluster.</p>
+<p><img alt="User menu → Credentials → SSH keys." src="../../_images/waldur_user_menu.png" /></p>
+<p><img alt="The SSH keys page: click Add key." src="../../_images/waldur_ssh_keys.png" /></p>
+<p><img alt="Paste the public key, give it a name and click Import key." src="../../_images/waldur_ssh_add_key.png" /></p>
+<p><strong>Step 3: connect.</strong> Copy the command from your resource page in Waldur (<strong>Getting started → Access using SSH</strong>). It looks like this:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ssh</span> <span class="o">&lt;</span><span class="n">username</span><span class="o">&gt;</span><span class="nd">@login01</span><span class="o">.</span><span class="n">hpc</span><span class="o">-</span><span class="n">net</span><span class="o">.</span><span class="n">lv</span>
+</pre></div>
+</div>
+<p><img alt="The ready-to-copy SSH command on the resource page." src="../../_images/waldur_ssh_command.png" /></p>
+<p>The first time, you are asked to confirm the server; type <code class="docutils literal notranslate"><span class="pre">yes</span></code>.</p>
+<p><img alt="The first connection: type yes to trust the server." src="../../_images/term_ssh_first_login.png" /></p>
+<p>Lost a laptop? Delete that key in Waldur and it stops working.</p>
+<p><strong>Never share</strong> the private key file (<code class="docutils literal notranslate"><span class="pre">id_ed25519</span></code>, the one without <code class="docutils literal notranslate"><span class="pre">.pub</span></code>): not with colleagues, not with HPC staff, not with an AI.</p>
+</section>
+</section>
+<section id="copy-files">
+<h2>4. Copy files<a class="headerlink" href="#copy-files" title="Link to this heading"></a></h2>
+<p><strong>Small files:</strong> use <strong>Files</strong> in Open OnDemand. Drag and drop to upload, click to download.</p>
+<p><img alt="Files in Open OnDemand: New File, Upload, Download and Open in Terminal." src="../../_images/ood_files.png" /></p>
+<p><strong>Large files or many files:</strong> use <code class="docutils literal notranslate"><span class="pre">rsync</span></code> from a terminal on your own computer. If the connection breaks, run the same command again and it continues where it stopped.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="c1"># from your computer to Rudens</span>
+<span class="n">rsync</span> <span class="o">-</span><span class="n">avP</span> <span class="o">./</span><span class="n">my</span><span class="o">-</span><span class="n">data</span><span class="o">/</span> <span class="o">&lt;</span><span class="n">username</span><span class="o">&gt;</span><span class="nd">@login01</span><span class="o">.</span><span class="n">hpc</span><span class="o">-</span><span class="n">net</span><span class="o">.</span><span class="n">lv</span><span class="p">:</span><span class="o">~/</span><span class="n">my</span><span class="o">-</span><span class="n">data</span><span class="o">/</span>
+
+<span class="c1"># from Rudens to your computer</span>
+<span class="n">rsync</span> <span class="o">-</span><span class="n">avP</span> <span class="o">&lt;</span><span class="n">username</span><span class="o">&gt;</span><span class="nd">@login01</span><span class="o">.</span><span class="n">hpc</span><span class="o">-</span><span class="n">net</span><span class="o">.</span><span class="n">lv</span><span class="p">:</span><span class="o">~/</span><span class="n">results</span><span class="o">/</span> <span class="o">./</span><span class="n">results</span><span class="o">/</span>
+</pre></div>
+</div>
+<p><img alt="rsync shows progress for each file and a summary at the end." src="../../_images/term_rsync.png" /></p>
+</section>
+<section id="your-first-job">
+<h2>5. Your first job<a class="headerlink" href="#your-first-job" title="Link to this heading"></a></h2>
+<p>You do not start heavy programs on the login node directly. You write a short <strong>job script</strong> that says what to run and what it needs, and <strong>Slurm</strong> (the scheduler) runs it as soon as the resources are free.</p>
+<p>Every job script must set three things: <code class="docutils literal notranslate"><span class="pre">--account</span></code>, <code class="docutils literal notranslate"><span class="pre">--partition</span></code> and <code class="docutils literal notranslate"><span class="pre">--time</span></code>.</p>
+<p><strong>Partitions on Rudens:</strong></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Partition</p></th>
+<th class="head"><p>For</p></th>
+<th class="head"><p>Longest job</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cpu</span></code></p></td>
+<td><p>Normal jobs</p></td>
+<td><p>24:00:00</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">gpu</span></code></p></td>
+<td><p>Jobs that use GPUs</p></td>
+<td><p>24:00:00</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Which account do I use?</strong> The account is shown on your resource page in Waldur. In a terminal you can list your accounts with:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>sacctmgr show assoc user=$USER format=account%30,partition,qos%30
+</pre></div>
+</div>
+<p><img alt="Example output: one account you can use." src="../../_images/term_sacctmgr.png" /></p>
+<p><strong>Step 1: write the script.</strong> Create a file called <code class="docutils literal notranslate"><span class="pre">job.sh</span></code> (in Open OnDemand: <strong>Files → New File</strong>; in a terminal: <code class="docutils literal notranslate"><span class="pre">nano</span> <span class="pre">job.sh</span></code>). Example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="ch">#!/bin/bash</span>
+<span class="c1">#SBATCH --job-name=my-first-job     # any name you like</span>
+<span class="c1">#SBATCH --account=&lt;account&gt;         # your project's account</span>
+<span class="c1">#SBATCH --partition=cpu             # which computers</span>
+<span class="c1">#SBATCH --time=01:00:00             # max run time, hours:minutes:seconds</span>
+<span class="c1">#SBATCH --ntasks=1                  # run one program</span>
+<span class="c1">#SBATCH --cpus-per-task=4           # CPU cores for it</span>
+<span class="c1">#SBATCH --mem=8G                    # memory (per node)</span>
+<span class="c1">#SBATCH --output=%x-%j.out          # output file: name-jobID.out</span>
+
+<span class="n">module</span> <span class="n">purge</span>                        <span class="c1"># start with a clean software setup</span>
+<span class="n">module</span> <span class="n">load</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>                <span class="c1"># load the software you need</span>
+
+<span class="n">python</span> <span class="n">my_script</span><span class="o">.</span><span class="n">py</span>                 <span class="c1"># your program</span>
+</pre></div>
+</div>
+<p>Find the software you need with <code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">avail</span></code>; <code class="docutils literal notranslate"><span class="pre">(D)</span></code> marks the default version.</p>
+<p><img alt="module avail lists the installed software." src="../../_images/term_module_avail.png" /></p>
+<p><strong>Step 2: submit it.</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sbatch</span> <span class="n">job</span><span class="o">.</span><span class="n">sh</span>
+</pre></div>
+</div>
+<p><img alt="Slurm answers with the job ID." src="../../_images/term_sbatch.png" /></p>
+<p><strong>Step 3: watch it.</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">squeue</span> <span class="o">--</span><span class="n">me</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">ST</span></code> column shows <code class="docutils literal notranslate"><span class="pre">PD</span></code> (waiting) or <code class="docutils literal notranslate"><span class="pre">R</span></code> (running). When the job is gone from the list, it has finished. You can also watch and cancel jobs in Open OnDemand under <strong>Jobs → Active Jobs</strong>.</p>
+<p><img alt="squeue --me: the job is running (ST = R)." src="../../_images/term_squeue_running.png" /></p>
+<p><strong>Step 4: read the result.</strong> Open <code class="docutils literal notranslate"><span class="pre">my-first-job-&lt;jobID&gt;.out</span></code> in the same folder. Everything your program printed, including error messages, is there. The file fills up while the job runs, so <code class="docutils literal notranslate"><span class="pre">tail</span> <span class="pre">-f</span> <span class="pre">&lt;file&gt;.out</span></code> shows progress live.</p>
+<p><img alt="The output file of the finished job." src="../../_images/term_job_out.png" /></p>
+<p><strong>Before the big run:</strong> ask only for what your program really uses (more cores do not make most programs faster, and you pay for everything you reserve), and start with a short test: small <code class="docutils literal notranslate"><span class="pre">--time</span></code>, small input.</p>
+<p><strong>Good to know:</strong></p>
+<ul class="simple">
+<li><p>A job starts in the folder where you ran <code class="docutils literal notranslate"><span class="pre">sbatch</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--mem</span></code> is per node (per computer), not for the whole job.</p></li>
+<li><p>Put <code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">purge</span></code> at the top of the script, so the job does not depend on what you had loaded when you submitted it.</p></li>
+<li><p>Email notifications (<code class="docutils literal notranslate"><span class="pre">--mail-type</span></code>) are not set up on Rudens.</p></li>
+</ul>
+</section>
+<section id="cost-and-budget">
+<h2>6. Cost and budget<a class="headerlink" href="#cost-and-budget" title="Link to this heading"></a></h2>
+<p>Every project has a budget in <strong>Core H</strong> (core hours). The same prices apply to everyone in the project.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>You use</p></th>
+<th class="head"><p>For</p></th>
+<th class="head"><p>Cost</p></th>
+<th class="head"><p>EUR (RTU)</p></th>
+<th class="head"><p>EUR (non-RTU)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1 CPU core</p></td>
+<td><p>1 hour</p></td>
+<td><p><strong>1 Core H</strong></p></td>
+<td><p><strong>0.015</strong></p></td>
+<td><p><strong>0.019</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>1 GPU</p></td>
+<td><p>1 hour</p></td>
+<td><p><strong>12 Core H</strong></p></td>
+<td><p><strong>0.18</strong></p></td>
+<td><p><strong>0.228</strong></p></td>
+</tr>
+</tbody>
+</table>
+<p>Current prices: <a class="reference external" href="https://hpc.rtu.lv/hpc/pakalpojumi/cenas/">https://hpc.rtu.lv/hpc/pakalpojumi/cenas/</a>.</p>
+<p><strong>How a job is charged:</strong> what you <em>reserved</em> × how long the job <em>actually ran</em>. A job that asks for 10 hours but finishes in 2 pays for 2. Cores you reserved but did not use are still paid for. Each core comes with a fixed amount of memory; asking for more memory counts as more cores.</p>
+<p><strong>Examples:</strong></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Job</p></th>
+<th class="head"><p>Calculation</p></th>
+<th class="head"><p>Cost</p></th>
+<th class="head"><p>EUR (RTU)</p></th>
+<th class="head"><p>EUR (non-RTU)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1 core for 10 hours</p></td>
+<td><p>1 × 10</p></td>
+<td><p>10 Core H</p></td>
+<td><p>0.15</p></td>
+<td><p>0.19</p></td>
+</tr>
+<tr class="row-odd"><td><p>16 cores for 24 hours</p></td>
+<td><p>16 × 24</p></td>
+<td><p>384 Core H</p></td>
+<td><p>5.76</p></td>
+<td><p>7.30</p></td>
+</tr>
+<tr class="row-even"><td><p>2 computers × 32 cores for 12 hours</p></td>
+<td><p>64 × 12</p></td>
+<td><p>768 Core H</p></td>
+<td><p>11.52</p></td>
+<td><p>14.59</p></td>
+</tr>
+<tr class="row-odd"><td><p>1 GPU (+ 8 cores) for 5 hours</p></td>
+<td><p>1 × 12 × 5 + 8 × 5</p></td>
+<td><p>100 Core H</p></td>
+<td><p>1.50</p></td>
+<td><p>1.90</p></td>
+</tr>
+<tr class="row-even"><td><p>OnDemand Desktop left open over a weekend, 4 cores</p></td>
+<td><p>4 × 60</p></td>
+<td><p>240 Core H</p></td>
+<td><p>3.60</p></td>
+<td><p>4.56</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Where to see your balance:</strong> open your project in Waldur and click your Rudens resource. The box at the top right shows how much of the budget is used (in Core H). The <strong>Usage</strong> tab shows use by month for the whole project.</p>
+<p><img alt="Budget on the resource page: used / total." src="../../_images/waldur_budget.png" /></p>
+<p><strong>Need more Core H?</strong> Your group leader asks HPC Centre staff at <a class="reference external" href="mailto:hpc&#46;support&#37;&#52;&#48;rtu&#46;lv">hpc<span>&#46;</span>support<span>&#64;</span>rtu<span>&#46;</span>lv</a>. Admins do not add Core H to individual users; the budget belongs to the project.</p>
+<p><strong>How to spend less:</strong></p>
+<ul class="simple">
+<li><p><strong>Ask only for what your program uses.</strong> Many programs use 1 core, no matter how many you reserve. Test with 1, 4 and 8 cores and compare the run times.</p></li>
+<li><p><strong>Use GPUs only if your program supports them.</strong> A GPU hour costs as much as 12 core hours.</p></li>
+<li><p><strong>Close interactive sessions</strong> (OnDemand Desktop, <code class="docutils literal notranslate"><span class="pre">srun</span> <span class="pre">--pty</span> <span class="pre">bash</span></code>) when you stop working. They cost Core H while they are open.</p></li>
+<li><p><strong>Test small first:</strong> a short run with small input catches mistakes before they cost a full day of Core H.</p></li>
+<li><p><strong>Cancel jobs you no longer need:</strong> <code class="docutils literal notranslate"><span class="pre">scancel</span> <span class="pre">&lt;jobID&gt;</span></code>, or the red delete button in <strong>Jobs → Active Jobs</strong>.</p></li>
+</ul>
+<p><img alt="Cancelling a job in Open OnDemand: Jobs → Active Jobs → delete button." src="../../_images/ood_active_jobs_job.png" /></p>
+</section>
+<section id="other-ways-to-run">
+<h2>7. Other ways to run<a class="headerlink" href="#other-ways-to-run" title="Link to this heading"></a></h2>
+<p><strong>Interactive job on a compute node.</strong> Useful for testing or debugging. You get a terminal on a cluster computer that is reserved for you:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">srun</span> <span class="o">--</span><span class="n">account</span><span class="o">=&lt;</span><span class="n">account</span><span class="o">&gt;</span> <span class="o">--</span><span class="n">partition</span><span class="o">=</span><span class="n">cpu</span> <span class="o">--</span><span class="n">time</span><span class="o">=</span><span class="mi">01</span><span class="p">:</span><span class="mi">00</span><span class="p">:</span><span class="mi">00</span> <span class="o">--</span><span class="n">cpus</span><span class="o">-</span><span class="n">per</span><span class="o">-</span><span class="n">task</span><span class="o">=</span><span class="mi">4</span> <span class="o">--</span><span class="n">mem</span><span class="o">=</span><span class="mi">8</span><span class="n">G</span> <span class="o">--</span><span class="n">pty</span> <span class="n">bash</span>
+</pre></div>
+</div>
+<p>Type <code class="docutils literal notranslate"><span class="pre">exit</span></code> when you are done. Until then your budget is being used.</p>
+<p><strong>Job Composer</strong> (Open OnDemand, <strong>Jobs → Job Composer</strong>) creates, edits and submits job scripts in the browser.</p>
+<p><img alt="Jobs → Job Composer: New Job, Edit Files, Submit." src="../../_images/ood_job_composer.png" /></p>
+<p><strong>Desktop</strong> (Open OnDemand, <strong>Interactive Apps → Desktop</strong>) starts a graphical desktop on a compute node. Enter your account, the number of hours and the queue (partition), then click <strong>Launch</strong>. Leave the email box unchecked: email notifications are not set up.</p>
+<p><img alt="Interactive Apps → Desktop." src="../../_images/ood_desktop_form.png" /></p>
+<p>The same accounts, partitions and budget apply to all of these.</p>
+</section>
+<section id="everyday-commands">
+<h2>8. Everyday commands<a class="headerlink" href="#everyday-commands" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>I want to…</p></th>
+<th class="head"><p>Command</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Submit a job</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sbatch</span> <span class="pre">job.sh</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>See my jobs</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">squeue</span> <span class="pre">--me</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>See when a waiting job will probably start</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">squeue</span> <span class="pre">--me</span> <span class="pre">--start</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>See everything about one job</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">scontrol</span> <span class="pre">show</span> <span class="pre">job</span> <span class="pre">&lt;jobID&gt;</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Cancel a job</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">scancel</span> <span class="pre">&lt;jobID&gt;</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>Cancel all my jobs</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">scancel</span> <span class="pre">-u</span> <span class="pre">$USER</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>See my finished jobs</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sacct</span> <span class="pre">-X</span> <span class="pre">--format=jobid,jobname,state,elapsed,exitcode</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>See partitions and free computers</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sinfo</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Find software</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">avail</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>See my accounts</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sacctmgr</span> <span class="pre">show</span> <span class="pre">assoc</span> <span class="pre">user=$USER</span></code></p></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="scancel, then squeue --me (the job is gone) and sacct (state CANCELLED)." src="../../_images/term_scancel.png" /></p>
+</section>
+<section id="when-something-goes-wrong">
+<h2>9. When something goes wrong<a class="headerlink" href="#when-something-goes-wrong" title="Link to this heading"></a></h2>
+<p><strong>My job has been waiting for a long time.</strong> Run <code class="docutils literal notranslate"><span class="pre">squeue</span> <span class="pre">--me</span></code> and look at the last column, <code class="docutils literal notranslate"><span class="pre">NODELIST(REASON)</span></code>:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>You see</p></th>
+<th class="head"><p>What it means</p></th>
+<th class="head"><p>What to do</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Priority</span></code>, <code class="docutils literal notranslate"><span class="pre">Resources</span></code></p></td>
+<td><p>The cluster is busy; your job is in line.</p></td>
+<td><p>Nothing; wait.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Dependency</span></code></p></td>
+<td><p>It waits for another job you linked it to.</p></td>
+<td><p>Nothing; wait.</p></td>
+</tr>
+<tr class="row-even"><td><p>A word with <code class="docutils literal notranslate"><span class="pre">Time</span></code>, <code class="docutils literal notranslate"><span class="pre">Wall</span></code> or <code class="docutils literal notranslate"><span class="pre">Max</span></code> in it</p></td>
+<td><p>You asked for more than allowed (too long, too many cores or jobs).</p></td>
+<td><p>Cancel it (<code class="docutils literal notranslate"><span class="pre">scancel</span> <span class="pre">&lt;jobID&gt;</span></code>), ask for less, submit again.</p></td>
+</tr>
+<tr class="row-odd"><td><p>A word with <code class="docutils literal notranslate"><span class="pre">Grp</span></code>, <code class="docutils literal notranslate"><span class="pre">Billing</span></code> or <code class="docutils literal notranslate"><span class="pre">Minutes</span></code> in it</p></td>
+<td><p>Your project’s budget or limit is used up.</p></td>
+<td><p>Ask your group leader; see section 6.</p></td>
+</tr>
+<tr class="row-even"><td><p>Anything else, or you are not sure</p></td>
+<td><p></p></td>
+<td><p>Write to <a class="reference external" href="mailto:hpc&#46;support&#37;&#52;&#48;rtu&#46;lv">hpc<span>&#46;</span>support<span>&#64;</span>rtu<span>&#46;</span>lv</a> with your job ID.</p></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="A job waiting with reason AssocGrpMemMinutes: a project limit stops it from starting." src="../../_images/term_squeue_pending.png" /></p>
+<p><strong>My job finished but did not work.</strong> Open its <code class="docutils literal notranslate"><span class="pre">.out</span></code> file first; the answer is usually in the last lines. Then check:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sacct</span> <span class="o">-</span><span class="n">j</span> <span class="o">&lt;</span><span class="n">jobID</span><span class="o">&gt;</span> <span class="o">--</span><span class="nb">format</span><span class="o">=</span><span class="n">jobid</span><span class="p">,</span><span class="n">state</span><span class="o">%</span><span class="mi">15</span><span class="p">,</span><span class="n">exitcode</span><span class="p">,</span><span class="n">maxrss</span><span class="p">,</span><span class="n">elapsed</span>
+</pre></div>
+</div>
+<p><img alt="sacct for a job that ran out of memory: state OUT_OF_MEMORY." src="../../_images/term_sacct_failed.png" /></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>State</p></th>
+<th class="head"><p>Meaning</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">OUT_OF_MEMORY</span></code></p></td>
+<td><p>Needed more memory than you asked for.</p></td>
+<td><p>Increase <code class="docutils literal notranslate"><span class="pre">--mem</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">TIMEOUT</span></code></p></td>
+<td><p>Ran longer than <code class="docutils literal notranslate"><span class="pre">--time</span></code>.</p></td>
+<td><p>Increase <code class="docutils literal notranslate"><span class="pre">--time</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">FAILED</span></code></p></td>
+<td><p>Your program stopped with an error.</p></td>
+<td><p>Read the <code class="docutils literal notranslate"><span class="pre">.out</span></code> file; often a wrong file path or a missing <code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">load</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">CANCELLED</span></code></p></td>
+<td><p>You, or an admin, cancelled it.</p></td>
+<td><p>If it was not you, ask support.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Still stuck?</strong> Use the prompts in <a class="reference internal" href="rudens-ai-prompts.html"><span class="std std-doc">Rudens: Getting help from AI</span></a>, or write to <a class="reference external" href="mailto:hpc&#46;support&#37;&#52;&#48;rtu&#46;lv">hpc<span>&#46;</span>support<span>&#64;</span>rtu<span>&#46;</span>lv</a> with your username, the job ID, the path to your script and its <code class="docutils literal notranslate"><span class="pre">.out</span></code> file. Never send passwords or private keys.</p>
+</section>
+<section id="example-scripts">
+<h2>10. Example scripts<a class="headerlink" href="#example-scripts" title="Link to this heading"></a></h2>
+<p>Each example shows only the lines that differ from the script in section 5; keep <code class="docutils literal notranslate"><span class="pre">--account</span></code>, <code class="docutils literal notranslate"><span class="pre">--partition</span></code>, <code class="docutils literal notranslate"><span class="pre">--time</span></code> and the rest.</p>
+<p><strong>One program using many cores</strong> (most R, MATLAB, Python with numpy, OpenMP programs):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=16
+export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
+python my_script.py
+</pre></div>
+</div>
+<p><strong>MPI program on several computers:</strong> start it with <code class="docutils literal notranslate"><span class="pre">srun</span></code>, not <code class="docutils literal notranslate"><span class="pre">mpirun</span></code>.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="c1">#SBATCH --nodes=2</span>
+<span class="c1">#SBATCH --ntasks-per-node=32</span>
+<span class="n">module</span> <span class="n">load</span> <span class="o">&lt;</span><span class="n">mpi</span><span class="o">-</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="n">srun</span> <span class="o">./</span><span class="n">my_mpi_program</span>
+</pre></div>
+</div>
+<p><strong>GPU job:</strong> costs 12 Core H per GPU per hour, so use it only if your program really uses the GPU.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="c1">#SBATCH --partition=gpu</span>
+<span class="c1">#SBATCH --gres=gpu:1</span>
+<span class="c1">#SBATCH --cpus-per-task=8</span>
+<span class="n">python</span> <span class="n">train</span><span class="o">.</span><span class="n">py</span>
+</pre></div>
+</div>
+<p><strong>Same script for many input files (job array):</strong> each copy gets its own number in <code class="docutils literal notranslate"><span class="pre">$SLURM_ARRAY_TASK_ID</span></code>.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>#SBATCH --array=1-100%10            # 100 copies, at most 10 at the same time
+#SBATCH --output=%x-%A_%a.out
+python analyse.py input_${SLURM_ARRAY_TASK_ID}.csv
+</pre></div>
+</div>
+<p><strong>Run job B only after job A finished successfully:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>jid=$(sbatch --parsable jobA.sh)
+sbatch --dependency=afterok:$jid jobB.sh
+</pre></div>
+</div>
+</section>
+<section id="getting-help">
+<h2>11. Getting help<a class="headerlink" href="#getting-help" title="Link to this heading"></a></h2>
+<p>Write to <a class="reference external" href="mailto:hpc&#46;support&#37;&#52;&#48;rtu&#46;lv">hpc<span>&#46;</span>support<span>&#64;</span>rtu<span>&#46;</span>lv</a> with your username and, if it is about a job, the job ID, when:</p>
+<ul class="simple">
+<li><p>you can’t sign in, or your account, project or username is missing;</p></li>
+<li><p>your project needs more Core H;</p></li>
+<li><p>software you need is not in <code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">avail</span></code>;</p></li>
+<li><p>something in section 9 points to the administrators, or you tried for a while and are stuck.</p></li>
+</ul>
+<p>Never send passwords or private keys.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../../hpc.html" class="btn btn-neutral float-left" title="HPC cluster (supercomputer)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="rudens-moving-from-torque.html" class="btn btn-neutral float-right" title="Rudens: Moving from Moab/Torque to Slurm" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2025, RTU HPC center.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
