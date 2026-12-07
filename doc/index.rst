@@ -15,6 +15,9 @@ This page provides instructions for using different tools and interfaces availab
    hpc_platform.md
    01_waldur.md
    hpc.md
+   rudens-docs/en/rudens-user-guide.md
+   rudens-docs/en/rudens-moving-from-torque.md
+   rudens-docs/en/rudens-ai-prompts.md
    galaxy.md
    02_jupyter_hub.md
    seqr.md
